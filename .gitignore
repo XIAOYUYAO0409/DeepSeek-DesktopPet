@@ -1,30 +1,37 @@
 # --- Python ---
 __pycache__/
 *.py[cod]
-*.egg-info/
-.pytest_cache/
+*$py.class
+*.so
+.Python
 
-# --- 打包产物 ---
-dist/
+# --- 构建产物 ---
 build/
 build_test/
-*.exe
-*.7z
+dist/
+*.spec.bak
 
-# --- 构建/还原备份（gifsicle 二进制 + gif 原图，体积大且非源码） ---
+# --- 虚拟环境 ---
+.venv/
+venv/
+env/
+
+# --- 项目备份/弃用素材 ---
 build_bak/
-
-# --- 旧/无关素材与目录 ---
 pic/
+
+# --- 无关/私有目录 ---
+.workbuddy/
 MP4/
 picWork/
 
-# --- 运行生成的配置（含加密的 api_key，不应入库） ---
-*.json
+# --- 预览截图（非源码） ---
+*.png
+!img-Assets/**
+!大肥鱼_icon.ico
 
-# --- 私密工作记忆 ---
-.workbuddy/
-
-# --- 系统 ---
+# --- 编辑器/系统 ---
+.appveyor.yml
+.vscode/
+.idea/
 .DS_Store
-Thumbs.db
