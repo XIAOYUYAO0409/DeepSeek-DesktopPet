@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- 打包产物 ---
+dist/
+build/
+build_test/
+*.exe
+*.7z
+
+# --- 构建/还原备份（gifsicle 二进制 + gif 原图，体积大且非源码） ---
+build_bak/
+
+# --- 旧/无关素材与目录 ---
+pic/
+MP4/
+picWork/
+
+# --- 运行生成的配置（含加密的 api_key，不应入库） ---
+*.json
+
+# --- 私密工作记忆 ---
+.workbuddy/
+
+# --- 系统 ---
+.DS_Store
+Thumbs.db
