@@ -1,5 +1,9 @@
 # 大肥鱼余额监控桌面宠物 (DeepSeek-DesktopPet)
 
+<p align="center">
+  <img src="img-Assets/大肥鱼默认静态图.png" width="180" alt="大肥鱼默认状态">
+</p>
+
 一只住在桌面角落的圆润胖鱼，专门替你盯着 DeepSeek 的 API 余额。
 
 ## 功能
@@ -21,6 +25,18 @@ Python + PySide6 (Qt)，PyInstaller 单文件打包（约 40MB）。
 
 ## 素材
 所有运行时素材放在 img-Assets/ 目录。
+
+## 动画演示
+
+| 动画 | 名称 | 触发方式 |
+| :---: | --- | --- |
+| <img src="img-Assets/晃动待机.gif" width="200"> | 晃动待机 | 空闲随机播放 |
+| <img src="img-Assets/吃大米饭.gif" width="200"> | 吃大米饭 | 空闲随机播放（需有米） |
+| <img src="img-Assets/记小本本.gif" width="200"> | 记小本本 | 空闲随机 / 余额变化 |
+| <img src="img-Assets/思考疑惑.gif" width="200"> | 思考疑惑 | 空闲随机 / 余额变化 |
+| <img src="img-Assets/生气跺脚.gif" width="200"> | 生气跺脚 | 连续点击 5 下以上 |
+
+> 所有动画素材取自 `img-Assets/`，仓库内直接引用，无需外链。
 
 ## License
 MIT，详见 LICENSE 文件。
